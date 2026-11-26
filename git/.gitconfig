@@ -10,3 +10,10 @@
 
 [pull]
 	rebase = false
+[mergetool "mend"]
+	cmd = mend \"$BASE\" \"$LOCAL\" \"$REMOTE\" \"$MERGED\"
+	trustExitCode = true
+[mergetool]
+	keepBackup = false
+[merge]
+	tool = mend
