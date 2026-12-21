@@ -310,3 +310,7 @@ if [ -f '/Users/acemate/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/Use
 if [ -f '/Users/acemate/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/acemate/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
 
 export PATH="$PATH:$(go env GOPATH)/bin"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/acemate/.local/bin:$PATH"
