@@ -9,3 +9,28 @@ os:
   # float and opens it. lazygit keeps running, so <leader>lg comes back to the
   # same spot. See LazygitOpenInTab in nvim/lua/lazygit-float.lua.
   open: 'if [ -z "$NVIM" ]; then open {{filename}}; else nvim --server "$NVIM" --remote-expr "v:lua.LazygitOpenInTab(''{{filename}}'')" >/dev/null; fi'
+gui:
+  nerdFontsVersion: "3"
+  border: rounded
+  showRandomTip: false
+  showCommandLog: false
+  showBottomLine: false
+  expandFocusedSidePanel: true
+  showNumstatInFilesView: true
+  sidePanels:
+    - [status]
+    - [files, worktrees, submodules]
+    - [branches, remotes, tags]
+    - [commits, reflog]
+  # graphite colours, see nvim/lua/plugins/catppuccin.lua
+  theme:
+    activeBorderColor:
+      - "#96b2d7"
+      - bold
+    inactiveBorderColor:
+      - "#696a6d"
+    selectedLineBgColor:
+      - "#394454"
+git:
+  pagers:
+    - pager: delta --dark --paging=never

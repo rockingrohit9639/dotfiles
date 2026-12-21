@@ -19,6 +19,7 @@ BREW_PACKAGES=(
   fd             # fast find
   fzf            # fuzzy finder, drives fzf-tab and Ctrl-R
   gh             # GitHub CLI
+  git-delta      # diff pager, used by lazygit
   go             # toolchain for gopls
   lazygit        # git TUI
   neovim
