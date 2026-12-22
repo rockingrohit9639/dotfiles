@@ -21,6 +21,7 @@ BREW_PACKAGES=(
   gh             # GitHub CLI
   git-delta      # diff pager, used by lazygit
   go             # toolchain for gopls
+  herdr          # terminal multiplexer for coding agents
   lazygit        # git TUI
   neovim
   ripgrep        # rg, powers telescope live_grep
@@ -101,6 +102,21 @@ install_brew_packages() {
   if ! have bun; then
     log "Installing bun..."
     brew install oven-sh/bun/bun
+  fi
+}
+
+# ─── Herdr desktop app ───────────────────────────────────────
+# Separate from the herdr CLI above; configured by the herdr-app stow package.
+install_herdr_app() {
+  if [[ "$OS" != Darwin || "$(uname -m)" != arm64 ]]; then
+    warn "The Herdr app cask is Apple silicon only; skipping."
+    return 0
+  fi
+  if [[ -d /Applications/Herdr.app ]]; then
+    log "Herdr app already installed."
+  else
+    log "Installing the Herdr app..."
+    brew install --cask herdr-app
   fi
 }
 
@@ -292,6 +308,7 @@ main() {
   install_system_packages
   setup_homebrew
   install_brew_packages
+  install_herdr_app
   install_fonts
   install_node
   install_oh_my_zsh
