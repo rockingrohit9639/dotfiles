@@ -140,16 +140,6 @@
                       "content": {
                         "mod": "changes"
                       }
-                    },
-                    {
-                      "id": "workflows",
-                      "type": "block",
-                      "content": {
-                        "mod": "dashboard",
-                        "props": {
-                          "show": "workflows"
-                        }
-                      }
                     }
                   ],
                   "active": "files"

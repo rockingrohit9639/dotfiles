@@ -79,14 +79,6 @@
     "cmd-backspace": "send:\u0015"
   },
   "layout:my-main": {
-    "cmd-shift-o": "my-tabs.workflows",
-    "cmd-shift-i": {
-      "command": "tab.new",
-      "args": {
-        "name": "overview",
-        "mod": "dashboard"
-      }
-    },
     "cmd-shift-e": "my-tabs.files",
     "cmd-shift-g": "my-tabs.changes",
     "cmd-shift-t": "my-tabs.titles"
