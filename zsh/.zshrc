@@ -301,16 +301,16 @@ function yy() {
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
 
 # opencode
-export PATH=/Users/acemate/.opencode/bin:$PATH
+export PATH="$HOME/.opencode/bin:$PATH"
 
 # The next line updates PATH for the Google Cloud SDK.
-if [ -f '/Users/acemate/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/acemate/Downloads/google-cloud-sdk/path.zsh.inc'; fi
+if [ -f "$HOME/Downloads/google-cloud-sdk/path.zsh.inc" ]; then . "$HOME/Downloads/google-cloud-sdk/path.zsh.inc"; fi
 
 # The next line enables shell command completion for gcloud.
-if [ -f '/Users/acemate/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/acemate/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
+if [ -f "$HOME/Downloads/google-cloud-sdk/completion.zsh.inc" ]; then . "$HOME/Downloads/google-cloud-sdk/completion.zsh.inc"; fi
 
 export PATH="$PATH:$(go env GOPATH)/bin"
 
 
 # Added by Antigravity CLI installer
-export PATH="/Users/acemate/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
